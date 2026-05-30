@@ -1,0 +1,43 @@
+{
+  "name": "avp-wallet-sdk",
+  "version": "1.0.0",
+  "description": "JavaScript client for the AVP Agent Verification Protocol — multi-chain wallet trust scoring with Sybil resistance and ZK nullifiers",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "web3",
+    "wallet",
+    "verification",
+    "blockchain",
+    "ethereum",
+    "solana",
+    "trust",
+    "sybil",
+    "avp"
+  ],
+  "author": "Oyewole Emmanuel Abiodun",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ABICITYE/avp-sdk"
+  },
+  "homepage": "https://avp-protocol.onrender.com/docs",
+  "bugs": {
+    "url": "https://github.com/ABICITYE/avp-sdk/issues"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {},
+  "type": "module"
+}
