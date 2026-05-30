@@ -1,6 +1,6 @@
 {
   "name": "avp-wallet-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "JavaScript client for the AVP Agent Verification Protocol — multi-chain wallet trust scoring with Sybil resistance and ZK nullifiers",
   "main": "src/index.js",
   "module": "src/index.js",
